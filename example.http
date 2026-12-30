@@ -1,0 +1,7 @@
+POST http://localhost:8081/locations
+
+{
+    "first_name":"fn",
+    "last_name":"ln",
+    "mail":"abc@example.com"
+}
